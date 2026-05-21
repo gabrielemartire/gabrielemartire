@@ -1,4 +1,4 @@
-## Gabriele Martire — System Integration Engineer OT / IT
+## Gabriele Martire | System Integration Engineer OT / IT
 
 *System integration engineer with 13 years of experience on complex industrial projects — field commissioning, PLC/HMI development, IV&V, and IIoT pipelines.*
 
