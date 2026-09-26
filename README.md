@@ -11,6 +11,10 @@
 | IT / Dev | `NextJS` `PostgreSQL` `TypeScript` |
 | OT / Field | `Siemens TIA Portal` `Rockwell` `Modbus` `Profinet` `OPC-UA` |
 
+### · Projects
+- [Stompat_Studio_PDF_a_beneficio_della_gloriosa_causa_ritaglio_Stampante](https://gabrielemartire.github.io/Stompat_Studio_PDF_a_beneficio_della_gloriosa_causa_ritaglio_Stampante/)
+- [Seguito Lan Rete](https://seguito-lan-rete.gabriele-martire.workers.dev/)
+
 ### · Link
 
  [gabriele.martire@gmail.com](mailto:gabriele.martire@gmail.com)
