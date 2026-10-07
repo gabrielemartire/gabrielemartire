@@ -12,10 +12,9 @@
 | OT / Field | `Siemens TIA Portal` `Rockwell` `Modbus` `Profinet` `OPC-UA` |
 
 ### · Projects
-- [Stompat_Studio_PDF_a_beneficio_della_gloriosa_causa_ritaglio_Stampante](https://gabrielemartire.github.io/Stompat_Studio_PDF_a_beneficio_della_gloriosa_causa_ritaglio_Stampante/)
+- [STOMPAT - Studio PDF a beneficio della gloriosa causa ritaglio Stampante](https://gabrielemartire.github.io/Stompat_Studio_PDF_a_beneficio_della_gloriosa_causa_ritaglio_Stampante/)
 - [Seguito Lan Rete](https://seguito-lan-rete.gabriele-martire.workers.dev/)
-- [docket](https://docket.gabriele-martire.workers.dev/)
-- [conta-bastone](https://conta-bastone.gabriele-martire.workers.dev/)
+- [Docket](https://docket.gabriele-martire.workers.dev/)
 
 ### · Link
 
