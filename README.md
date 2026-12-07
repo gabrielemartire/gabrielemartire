@@ -16,9 +16,6 @@
 - [Sito_galattico_per_scansionare_un_PDF](https://gabrielemartire.github.io/Sito_galattico_per_scansionare_per_finta_un_PDF/)
 - ▶ Gioca a [Una spedizione ornitologica](https://gabrielemartire.github.io/una-spedizione-ornitologica/)
 
-#### · altro
- [killFairytail](https://kill-fairytail-m8.gabriele-martire.workers.dev)
-
 ### · Link
 
  [gabriele.martire@gmail.com](mailto:gabriele.martire@gmail.com)
