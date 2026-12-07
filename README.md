@@ -13,7 +13,7 @@
 
 ### · Projects
 - [Sito_galattico_per_ritagliare_un_PDF](https://gabrielemartire.github.io/Sito_galattico_per_ritagliare_un_PDF/)
-- [Sito_galattico_per_scansionare_un_PDF](https://github.com/gabrielemartire/Sito_galattico_per_scansionare_per_finta_un_PDF)
+- [Sito_galattico_per_scansionare_un_PDF](https://gabrielemartire.github.io/Sito_galattico_per_scansionare_per_finta_un_PDF/)
 - ▶ Gioca a [Una spedizione ornitologica](https://gabrielemartire.github.io/una-spedizione-ornitologica/)
 
 #### · altro
